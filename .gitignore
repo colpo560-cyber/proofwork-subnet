@@ -1,0 +1,46 @@
+# Secrets / keys â€” NEVER commit (controls netuid 732)
+.env
+wallet-backup/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Vendored Bittensor subnet template (reference only, keeps its own git) â€” not committed
+template/
+
+# Runtime state written by the gateway at run time
+data/ledger.json
+
+# scratch preview page
+demo-site/_hero-preview.html
+demo-site/_landing_shot.png
+
+# themed landing: source kept, build artifacts ignored
+_theme_kilnworks/node_modules/
+_theme_kilnworks/dist/
+demo-site/_shot_*.png
+demo-site/_hero-preview.html
+*.zip
+data/coverage.json
+
+# never commit documents / scratch diagnostics
+*.pdf
+scripts/_*.py
+
+# presentation layer — deployed separately, not part of the code submission
+_theme_kilnworks/
+demo-site/
+
+# consumer / product layer (Maneki) — kept on disk, not in the subnet submission
+pop/apply.py
+pop/pipeline.py
+gateway/
+requirements-gateway.txt
+docs/API.md
+docs/archive/
+notes/RESEARCH.md
+notes/VISION.md
+scripts/test_apply_loop.py
+scripts/seed_employer_demo.py
