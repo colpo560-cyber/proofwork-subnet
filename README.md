@@ -1,12 +1,19 @@
 # Proofwork — a source-verified labor-market subnet
 
-**Proofwork** is a **Bittensor subnet** (testnet **netuid 732**) where miners compete to produce
-labor-market intelligence and get paid only when a validator can **prove** they were right — by
-re-checking the **live source**. Nothing is taken on trust.
+**Proofwork** is a **Bittensor subnet** (testnet **netuid 732**): a decentralized, self-improving
+engine for the job market. Miners compete to produce labor-market intelligence and get paid only
+when a validator can **prove** they were right — against the **live source**, and real **hiring
+outcomes**. Verification isn't the product; it's the **foundation**. On top of it the network maps
+the market, discovers who's hiring, and learns who actually gets hired. Nothing is taken on trust.
 
-> **One line:** proof-of-posting for the job market. Every job a miner reports is re-opened at its
-> source; every company a miner discovers is verified before it counts. No central crawler, no
-> hand-kept source list — coverage emerges from an open market of miners.
+> **One line:** a recruiting engine you can trust — because every job, every company and (soon)
+> every match is proven at the source. Verify is step one; the payoff is a market map that grows
+> itself and a matcher scored by who really got hired.
+
+## Demo
+
+A 40-second overview (AI-generated promo): [`media/proofwork-promo.mp4`](media/proofwork-promo.mp4)
+— download to watch. For the mechanism running live, see [`docs/RUNBOOK.md`](docs/RUNBOOK.md).
 
 ---
 
